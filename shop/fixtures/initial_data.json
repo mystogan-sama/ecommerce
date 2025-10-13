@@ -1,0 +1,146 @@
+[
+  {
+    "model": "shop.category",
+    "pk": 1,
+    "fields": {
+      "name": "Pria",
+      "parent": null
+    }
+  },
+  {
+    "model": "shop.category",
+    "pk": 2,
+    "fields": {
+      "name": "Wanita",
+      "parent": null
+    }
+  },
+  {
+    "model": "shop.category",
+    "pk": 3,
+    "fields": {
+      "name": "Anak",
+      "parent": null
+    }
+  },
+  {
+    "model": "shop.category",
+    "pk": 4,
+    "fields": {
+      "name": "Bayi",
+      "parent": null
+    }
+  },
+
+  {
+    "model": "shop.product",
+    "pk": 1,
+    "fields": {
+      "name": "Kemeja Pria",
+      "description": "Kemeja Pria",
+      "price": "150000.00",
+      "stock": 10,
+      "is_active": true,
+      "created_at": "2025-07-26T04:37:02.625050Z",
+      "category": 1
+    }
+  },
+  {
+    "model": "shop.product",
+    "pk": 2,
+    "fields": {
+      "name": "Kemeja Wanita",
+      "description": "Kemeja Wanita",
+      "price": "350000.00",
+      "stock": 10,
+      "is_active": true,
+      "created_at": "2025-07-26T04:37:17.018822Z",
+      "category": 2
+    }
+  },
+  {
+    "model": "shop.product",
+    "pk": 3,
+    "fields": {
+      "name": "Kemeja Anak Laki-laki",
+      "description": "Kemeja Anak Laki-laki",
+      "price": "80000.00",
+      "stock": 10,
+      "is_active": true,
+      "created_at": "2025-07-26T04:37:35.142338Z",
+      "category": 3
+    }
+  },
+  {
+    "model": "shop.product",
+    "pk": 4,
+    "fields": {
+      "name": "Kemeja Anak Perempuan",
+      "description": "Kemeja Anak Perempuan",
+      "price": "90000.00",
+      "stock": 10,
+      "is_active": true,
+      "created_at": "2025-07-26T04:42:51.280895Z",
+      "category": 3
+    }
+  },
+  {
+    "model": "shop.product",
+    "pk": 5,
+    "fields": {
+      "name": "Kemeja Bayi",
+      "description": "Kemeja Bayi",
+      "price": "55000.00",
+      "stock": 10,
+      "is_active": true,
+      "created_at": "2025-07-26T04:43:10.602719Z",
+      "category": 4
+    }
+  },
+
+  {
+    "model": "shop.productimage",
+    "pk": 1,
+    "fields": {
+      "image": "image/upload/v1753505010/tpteqazqaald2nq4r3de.jpg",
+      "is_primary": true,
+      "product": 1
+    }
+  },
+  {
+    "model": "shop.productimage",
+    "pk": 2,
+    "fields": {
+      "image": "image/upload/v1753505017/oqzd8mlpymygh1lalbwi.jpg",
+      "is_primary": true,
+      "product": 2
+    }
+  },
+  {
+    "model": "shop.productimage",
+    "pk": 3,
+    "fields": {
+      "image": "image/upload/v1753505023/v8bovqt4b661ttdsgsjb.jpg",
+      "is_primary": true,
+      "product": 3
+    }
+  },
+  {
+    "model": "shop.productimage",
+    "pk": 4,
+    "fields": {
+      "image": "image/upload/v1753505031/n5bxsignagwhwud2bfpf.jpg",
+      "is_primary": true,
+      "product": 4
+    }
+  },
+  {
+    "model": "shop.productimage",
+    "pk": 5,
+    "fields": {
+      "image": "image/upload/v1753505039/xsxha5dn10cdgjqdtuh0.jpg",
+      "is_primary": true,
+      "product": 5
+    }
+  }
+]

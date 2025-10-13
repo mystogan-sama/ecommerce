@@ -9,7 +9,7 @@ https://docs.djangoproject.com/en/5.0/topics/settings/
 For the full list of settings and their values, see
 https://docs.djangoproject.com/en/5.0/ref/settings/
 """
-
+from datetime import timedelta
 from pathlib import Path
 
 import cloudinary
@@ -40,17 +40,36 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
     'rest_framework',
+    'rest_framework_simplejwt',
     'shop',
     'cloudinary',
     'cloudinary_storage',
     'corsheaders',
 ]
 
+REST_FRAMEWORK = {
+    'DEFAULT_AUTHENTICATION_CLASSES': (
+        'rest_framework_simplejwt.authentication.JWTAuthentication',
+    ),
+    "DEFAULT_PERMISSION_CLASSES": (
+        "rest_framework.permissions.AllowAny",
+    )
+}
+
+
 cloudinary.config(
   cloud_name = "insabaaset",
   api_key = "125558787359465",
   api_secret = "Velo3UAEv1OJzPLJuJd94a4p8Lw"
 )
+
+SIMPLE_JWT = {
+    "ACCESS_TOKEN_LIFETIME": timedelta(minutes=15),   # aman karena pendek
+    "REFRESH_TOKEN_LIFETIME": timedelta(days=30),     # user tetap login 30 hari
+    "ROTATE_REFRESH_TOKENS": True,                    # bikin refresh baru tiap kali dipakai
+    "BLACKLIST_AFTER_ROTATION": True,                 # blacklist refresh lama
+    "AUTH_HEADER_TYPES": ("Bearer",),
+}
 
 DEFAULT_FILE_STORAGE = 'cloudinary_storage.storage.MediaCloudinaryStorage'
 
@@ -89,6 +108,7 @@ TEMPLATES = [
 
 WSGI_APPLICATION = 'ecommerce.wsgi.application'
 
+AUTH_USER_MODEL = "shop.CustomUser"
 
 # Database
 # https://docs.djangoproject.com/en/5.0/ref/settings/#databases
